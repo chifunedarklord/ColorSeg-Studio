@@ -4,7 +4,7 @@
 
 ## Yêu cầu hệ thống
 
-- **Hệ điều hành:** Linux (khuyến nghị môi trường desktop có X11/Wayland).
+- **Hệ điều hành:** Linux (X11/Wayland) hoặc Windows 10/11.
 - **Python:** Python 3.10 trở lên (đã kiểm thử trên Python 3.14/Linux).
 - **Công cụ:** `python3-venv` (hoặc `uv`) và kết nối mạng cho lần cài đặt thư viện đầu tiên.
 
@@ -19,6 +19,8 @@ Các thư viện chính trong `requirements.txt`:
 
 Clone repository về máy và chạy script cài đặt:
 
+### Trên Linux
+
 ```bash
 git clone https://github.com/chifunedarklord/ColorSeg-Studio.git
 cd ColorSeg-Studio
@@ -29,6 +31,24 @@ chmod +x setup.sh run.sh
 
 - `setup.sh` sẽ tự động tạo môi trường ảo `.venv` (ưu tiên `uv`, nếu không có sẽ dùng `python3 -m venv`) và cài đặt các gói phụ thuộc từ `requirements.txt`.
 - Sau khi cài đặt xong, những lần sau chỉ cần chạy `./run.sh` (có thể gọi từ bất kỳ thư mục nào).
+
+### Trên Windows (PowerShell / Command Prompt)
+
+```powershell
+git clone https://github.com/chifunedarklord/ColorSeg-Studio.git
+cd ColorSeg-Studio
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
+```
+
+- Những lần sau chỉ cần kích hoạt môi trường ảo và chạy lại:
+
+```powershell
+.venv\Scripts\activate
+python main.py
+```
 
 ## Hướng dẫn sử dụng nhanh
 
