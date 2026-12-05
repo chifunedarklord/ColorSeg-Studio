@@ -1,11 +1,11 @@
 # ColorSeg Studio
 
-Ứng dụng desktop tiếng Việt (PySide6 / Qt Widgets) phục vụ đề tài **Phân đoạn ảnh màu bằng GrabCut**, hỗ trợ xử lý ảnh cục bộ trên Linux (không gửi ảnh ra ngoài).
+Ứng dụng desktop **Phân đoạn ảnh màu bằng GrabCut**, hỗ trợ xử lý ảnh cục bộ trên Linux.
 
 ## Yêu cầu hệ thống
 
-- **Hệ điều hành:** Linux (X11/Wayland) hoặc Windows 10/11.
-- **Python:** Python 3.10 trở lên (đã kiểm thử trên Python 3.14/Linux).
+- **Hệ điều hành:** Linux hoặc Windows 10/11.
+- **Python:** Python 3.10 trở lên.
 - **Công cụ:** `python3-venv` (hoặc `uv`) và kết nối mạng cho lần cài đặt thư viện đầu tiên.
 
 Các thư viện chính trong `requirements.txt`:
