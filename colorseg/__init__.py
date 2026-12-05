@@ -1,0 +1,1 @@
+"""ColorSeg Studio desktop interface."""

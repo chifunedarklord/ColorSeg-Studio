@@ -1,0 +1,64 @@
+{
+  "source": "https://www.robots.ox.ac.uk/~vgg/data/iseg/",
+  "subset": [
+    "banana1",
+    "bush",
+    "flower",
+    "llama",
+    "person1",
+    "teddy",
+    "scissors",
+    "cat_2007_000528"
+  ],
+  "uncertain_boundary_label": 128,
+  "records": [
+    {
+      "image": "banana1.bmp",
+      "image_sha256": "7dae20dbc545fcdee776b37c28a4cf2f04522d6f22da75d293489c1636bd0189",
+      "mask_sha256": "a1c2bc4290659a21c7c22dc84f667bbc47285a29415605e26ea3d8cfe34f05a2",
+      "annotation_sha256": "09166592ade76dbc649baa7668590bad64a0fe711fd80beb1d61e8d30c7bd0ca"
+    },
+    {
+      "image": "bush.jpg",
+      "image_sha256": "92765722052f19070773a9099e639196b7d40aaf03c6769cfafa54b4c8473e4e",
+      "mask_sha256": "331debe4a4ef4fd022291de298d9d755375a3637247715873bbd52b18bf131a8",
+      "annotation_sha256": "bcae753bf4d024058cfaa1ba3f9df97dc9e92edf753ebb5bff205526fa4e72cf"
+    },
+    {
+      "image": "flower.jpg",
+      "image_sha256": "899cd09571c386900b1e8132978fa3c8d120bc3ced815f4ed798779e850b6afa",
+      "mask_sha256": "ccc47cb58a83cd8ae51e071e5a43f3ac10f6fd7375b985833a05b3de7ad322f9",
+      "annotation_sha256": "d1b176084c01833e62c943aa1856f1c39cd2b04656e446c02aec2268ce87a142"
+    },
+    {
+      "image": "llama.bmp",
+      "image_sha256": "773bd67ec7c710e02fd10198f2c73e26dfea7ac1545b49eb8fe223477446240c",
+      "mask_sha256": "62d537fc1c15b971337afd1106ec6f89ad1ca53ab17a774bc99e516cc5f70202",
+      "annotation_sha256": "95d781e0fe8c6b567fe342a32d1d3b86fb0e5731289950d1c83878d04f1abb2b"
+    },
+    {
+      "image": "person1.jpg",
+      "image_sha256": "6a1f0689309de29c4734451a857ead3132cc1ada86ac0593fc2fb1c8defb2e72",
+      "mask_sha256": "27ede6271b0017683c8e2340a8d322f0fdd40cfaf28178285b180843505971d5",
+      "annotation_sha256": "935cdce2912e4b1cfada00f784abf99622253e2cfa4901b6fb28df73e4239ac3"
+    },
+    {
+      "image": "teddy.jpg",
+      "image_sha256": "79e32836fe1e77978df9384b3871b5916c480c815c1ed6622d41609e04a358cb",
+      "mask_sha256": "b794d9b9e97153f2ccab073b8552a930ba3c7ae6d2ade4f2fec942f43ed30e8e",
+      "annotation_sha256": "6e30f8a20db888d3f15631f38a9bb03170759ee1b0b74fb1eb79c327378bf805"
+    },
+    {
+      "image": "scissors.jpg",
+      "image_sha256": "40297756fc5e37a752a5cb0fe205058d8c5626e7a7310d0114f088da4b728c3b",
+      "mask_sha256": "5109a9ce5589cb732c3b9de422f466334b9724f72e6c844075ae94dc83113734",
+      "annotation_sha256": "72ccd2ebc9a895137a2d41159fdc7e46f5abcace6d8cbc6dc6b846a63b36ba0a"
+    },
+    {
+      "image": "cat_2007_000528.jpg",
+      "image_sha256": "e12611afc98b51a00e4fdb2c7e2bdffe22ad1854aa333e37f183f106857b92e9",
+      "mask_sha256": "aea899af130bd322ade0307a201f039c2739ef4eecb823b71b6da1d56aa4702b",
+      "annotation_sha256": "ed5b607c093a84fa00312f97f7f4f34379573a2edc6a0720c1f146fed02d6b26"
+    }
+  ]
+}

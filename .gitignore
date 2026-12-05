@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Chi giu source code va anh chay tren GitHub
+tests/
+docs/
+tools/
+.impeccable/
+AGENTS.md
+PRODUCT.md
+KHOI-PHUC.md
+recovery-log.json
+recovery-manifest.json
+*.docx
+*.doc
